@@ -1,0 +1,1036 @@
+{
+ "since": "2026-11-14T16:57:05.380Z",
+ "schema": 1,
+ "gameUrl": "https://nicolas06061997.github.io/mythoria-game/",
+ "dashboardUrl": "https://nicolas06061997.github.io/mythoria-guardian/",
+ "ntfyTopic": "mythoria-guardian-3c7943c185c1",
+ "repo": "nicolas06061997/mythoria-game",
+ "counters": {
+  "checks": 330,
+  "liveChecks": 263,
+  "trialChecks": 67,
+  "problemsDetected": 1,
+  "problemsResolved": 1,
+  "publications": 44,
+  "rollbacks": 2,
+  "blocked": 1,
+  "reports": 34
+ },
+ "agents": [
+  {
+   "id": "testeur",
+   "name": "Testeur",
+   "role": "Joue au jeu toutes les heures (téléphone + ordinateur) et relève les problèmes.",
+   "last": "2026-12-19T08:18:42.250Z",
+   "lastText": "47/48 étapes réussies"
+  },
+  {
+   "id": "gardien",
+   "name": "Publication protégée",
+   "role": "Ne publie une modification que si tout est vert, contrôle le site en ligne, revient en arrière si besoin.",
+   "last": "2026-11-24T03:00:38.944Z",
+   "lastText": "Version 2026-11-24.1 publiée et vérifiée"
+  },
+  {
+   "id": "rapporteur",
+   "name": "Rapporteur",
+   "role": "Écrit le rapport quotidien et envoie les notifications.",
+   "last": "2026-12-18T22:26:04.157Z",
+   "lastText": "Rapport du 2026-12-18"
+  },
+  {
+   "id": "chef",
+   "name": "Guardian (chef)",
+   "role": "Discute avec toi et répartit le travail.",
+   "soon": true,
+   "last": null,
+   "lastText": null
+  },
+  {
+   "id": "reparateur",
+   "name": "Réparateur",
+   "role": "Corrige les bugs détectés puis relance les tests.",
+   "soon": true,
+   "last": null,
+   "lastText": null
+  },
+  {
+   "id": "graphiste",
+   "name": "Graphiste",
+   "role": "Repère ce qui est visuellement faible et propose des améliorations avant/après.",
+   "soon": true,
+   "last": null,
+   "lastText": null
+  },
+  {
+   "id": "equilibreur",
+   "name": "Équilibreur",
+   "role": "Simule des centaines de combats IA contre IA à chaque contrôle complet ; alerte si un héros dépasse 75 % ou tombe sous 25 % de victoires.",
+   "last": "2026-12-19T08:18:42.250Z",
+   "lastText": "600 combats · aucun héros hors des seuils"
+  },
+  {
+   "id": "artiste",
+   "name": "Directeur Artistique",
+   "role": "Compare les couleurs des boutons, bordures et icônes des menus à la charte graphique.",
+   "last": "2026-12-19T08:18:42.250Z",
+   "lastText": "Couleurs conformes à la charte"
+  },
+  {
+   "id": "ux",
+   "name": "Inspecteur Lisibilité",
+   "role": "Cherche les textes coupés, hors de l’écran ou trop peu contrastés.",
+   "last": "2026-12-19T08:18:42.250Z",
+   "lastText": "Textes lisibles, rien ne dépasse"
+  },
+  {
+   "id": "perf",
+   "name": "Traqueur de Performances",
+   "role": "Mesure la fluidité, la mémoire et le poids des images.",
+   "last": "2026-12-19T08:18:42.250Z",
+   "lastText": "Rien d'anormal · mémoire 36 Mo"
+  },
+  {
+   "id": "triche",
+   "name": "Anti-Triche",
+   "role": "Tente des actions interdites et une sauvegarde trafiquée : le jeu doit les refuser.",
+   "last": "2026-12-19T08:18:42.250Z",
+   "lastText": "13/15 tentatives repoussées"
+  },
+  {
+   "id": "ecrans",
+   "name": "Testeur Multi-écrans",
+   "role": "Rejoue le parcours sur Galaxy Fold plié, très petit écran et téléphone couché.",
+   "last": "2026-12-19T08:18:42.250Z",
+   "lastText": "3 écrans extrêmes · 0 point(s) à surveiller"
+  }
+ ],
+ "updatedAt": "2026-12-19T08:18:42.250Z",
+ "openProblems": 2,
+ "status": "ok",
+ "lastCheck": {
+  "at": "2026-12-19T08:18:42.250Z",
+  "trigger": "contrôle horaire",
+  "branch": "main",
+  "sha": "2ef4664",
+  "live": true,
+  "ok": true,
+  "quick": false,
+  "version": "2026-11-24.1",
+  "durationS": 1213,
+  "url": "https://github.com/nicolas06061997/mythoria-game/actions/runs/50462537529",
+  "problems": 0,
+  "warnings": 2,
+  "steps": [
+   47,
+   48
+  ],
+  "tests": [
+   9,
+   9
+  ],
+  "metrics": {
+   "telephone": {
+    "loadMs": 11208,
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh",
+    "fps_battle": 12.1,
+    "fps_kingdom": 20.2,
+    "fps_combat": 3.1,
+    "battle": {
+     "frames": 242,
+     "avgMs": 38.2,
+     "maxMs": 2428.2,
+     "slow": 4
+    },
+    "battleMs": 113342,
+    "fps_heros": 2.5,
+    "heapMo": 36,
+    "downloadMo": 9.4,
+    "artHorsCharte": 0,
+    "ux_horsEcran": 0,
+    "ux_coupe": 0,
+    "ux_contraste": 0,
+    "ux_recouverts": 0
+   },
+   "ordinateur": {
+    "loadMs": 12504,
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh",
+    "fps_battle": 5.7,
+    "fps_kingdom": 12.7,
+    "fps_combat": 2.2,
+    "battle": {
+     "frames": 259,
+     "avgMs": 46.9,
+     "maxMs": 3346.7,
+     "slow": 9
+    },
+    "battleMs": 146423,
+    "fps_heros": 2.5,
+    "heapMo": 36,
+    "downloadMo": 9.4,
+    "artHorsCharte": 0,
+    "ux_horsEcran": 0,
+    "ux_coupe": 0,
+    "ux_contraste": 0,
+    "ux_recouverts": 0
+   },
+   "fold": {
+    "loadMs": 7705,
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh",
+    "fps_battle": 17.4,
+    "fps_kingdom": 35.2,
+    "heapMo": 40,
+    "downloadMo": 9.1,
+    "artHorsCharte": 0,
+    "ux_horsEcran": 0,
+    "ux_coupe": 0,
+    "ux_contraste": 0,
+    "ux_recouverts": 0
+   },
+   "mini": {
+    "loadMs": 7374,
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh",
+    "fps_battle": 20.7,
+    "fps_kingdom": 34.3,
+    "heapMo": 48,
+    "downloadMo": 9.1,
+    "artHorsCharte": 0,
+    "ux_horsEcran": 0,
+    "ux_coupe": 0,
+    "ux_contraste": 0,
+    "ux_recouverts": 0
+   },
+   "paysage": {
+    "loadMs": 8506,
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh",
+    "fps_battle": 14.9,
+    "fps_kingdom": 17.3,
+    "heapMo": 33,
+    "downloadMo": 9.1,
+    "artHorsCharte": 0,
+    "ux_horsEcran": 0,
+    "ux_coupe": 0,
+    "ux_contraste": 0,
+    "ux_recouverts": 0
+   },
+   "guardian": {},
+   "bots": {
+    "cheatTests": 15,
+    "cheatRefused": 13,
+    "balance": {
+     "matches": 600,
+     "seconds": 14,
+     "best": [
+      "Korvaal",
+      58.9
+     ],
+     "worst": [
+      "Os-Errants",
+      34.2
+     ]
+    }
+   }
+  },
+  "devices": [
+   {
+    "id": "telephone",
+    "label": "Téléphone (412×915)",
+    "metrics": {
+     "loadMs": 11208,
+     "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh",
+     "fps_battle": 12.1,
+     "fps_kingdom": 20.2,
+     "fps_combat": 3.1,
+     "battle": {
+      "frames": 242,
+      "avgMs": 38.2,
+      "maxMs": 2428.2,
+      "slow": 4
+     },
+     "battleMs": 113342,
+     "fps_heros": 2.5,
+     "heapMo": 36,
+     "downloadMo": 9.4,
+     "artHorsCharte": 0,
+     "ux_horsEcran": 0,
+     "ux_coupe": 0,
+     "ux_contraste": 0,
+     "ux_recouverts": 0
+    },
+    "steps": [
+     {
+      "name": "Chargement du jeu",
+      "ok": true,
+      "warn": null,
+      "ms": 11220,
+      "notes": [
+       "Jeu ouvert en 11.2 s (dont 3,6 s minimum d'écran de chargement voulu)."
+      ],
+      "shots": []
+     },
+     {
+      "name": "Premier lancement (nom + récompense)",
+      "ok": true,
+      "warn": null,
+      "ms": 42895,
+      "notes": [
+       "Cinématique d’ouverture lancée puis passée."
+      ],
+      "shots": [
+       "telephone-intro.jpg",
+       "telephone-bienvenue.jpg",
+       "telephone-recompense.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Accueil",
+      "ok": true,
+      "warn": null,
+      "ms": 11253,
+      "notes": [
+       "Fluidité : 8.3 FPS (sans carte graphique).",
+       "Bots : 50 couleurs et 18 textes vérifiés."
+      ],
+      "shots": [
+       "telephone-battle.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Héros",
+      "ok": true,
+      "warn": null,
+      "ms": 12856,
+      "notes": [
+       "Bots : 192 couleurs et 48 textes vérifiés."
+      ],
+      "shots": [
+       "telephone-heroes.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Boutique",
+      "ok": true,
+      "warn": null,
+      "ms": 10975,
+      "notes": [
+       "Bots : 41 couleurs et 24 textes vérifiés."
+      ],
+      "shots": [
+       "telephone-shop.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Royaume",
+      "ok": true,
+      "warn": null,
+      "ms": 16793,
+      "notes": [
+       "Histoire de Vael affichée et lue jusqu'au bout.",
+       "Fluidité : 20.2 FPS (sans carte graphique).",
+       "Bots : 49 couleurs et 15 textes vérifiés."
+      ],
+      "shots": [
+       "telephone-kingdom.jpg",
+       "telephone-kingdom-histoire.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Clan",
+      "ok": true,
+      "warn": null,
+      "ms": 3734,
+      "notes": [
+       "Bots : 21 couleurs et 13 textes vérifiés."
+      ],
+      "shots": [
+       "telephone-clan.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Retour accueil",
+      "ok": true,
+      "warn": null,
+      "ms": 5689,
+      "notes": [
+       "Fluidité : 12.1 FPS (sans carte graphique)."
+      ],
+      "shots": []
+     },
+     {
+      "name": "Combat complet (une IA joue pour toi)",
+      "ok": true,
+      "warn": null,
+      "ms": 181763,
+      "notes": [
+       "Fluidité en combat : 3.1 FPS (sans carte graphique).",
+       "Combat terminé (win) après 113 s.",
+       "Calcul par image : moyenne 38.2 ms, pire 2428.2 ms."
+      ],
+      "shots": [
+       "telephone-combat.jpg",
+       "telephone-resultat.jpg"
+      ]
+     },
+     {
+      "name": "Mode Héros (20 s)",
+      "ok": true,
+      "warn": null,
+      "ms": 59349,
+      "notes": [
+       "Fluidité : 2.5 FPS (sans carte graphique)."
+      ],
+      "shots": [
+       "telephone-heros.jpg"
+      ]
+     },
+     {
+      "name": "Anti-triche : sauvegarde trafiquée",
+      "ok": true,
+      "warn": null,
+      "ms": 12306,
+      "notes": [
+       "✓ Sauvegarde trafiquée : le jeu s’ouvre quand même : aucune erreur.",
+       "✓ Nom du joueur contenant du code : affiché comme du texte.",
+       "✓ Deck et sortilège inventés : remplacés par le deck de départ.",
+       "ℹ️ Or / trophées / niveau trafiqués : acceptés (or 1000000000000000, trophées 1000000000, niveau 999) : la sauvegarde est sur le téléphone du joueur, sans serveur pour la vérifier."
+      ],
+      "shots": []
+     }
+    ]
+   },
+   {
+    "id": "ordinateur",
+    "label": "Ordinateur (1366×768)",
+    "metrics": {
+     "loadMs": 12504,
+     "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh",
+     "fps_battle": 5.7,
+     "fps_kingdom": 12.7,
+     "fps_combat": 2.2,
+     "battle": {
+      "frames": 259,
+      "avgMs": 46.9,
+      "maxMs": 3346.7,
+      "slow": 9
+     },
+     "battleMs": 146423,
+     "fps_heros": 2.5,
+     "heapMo": 36,
+     "downloadMo": 9.4,
+     "artHorsCharte": 0,
+     "ux_horsEcran": 0,
+     "ux_coupe": 0,
+     "ux_contraste": 0,
+     "ux_recouverts": 0
+    },
+    "steps": [
+     {
+      "name": "Chargement du jeu",
+      "ok": true,
+      "warn": null,
+      "ms": 12517,
+      "notes": [
+       "Jeu ouvert en 12.5 s (dont 3,6 s minimum d'écran de chargement voulu)."
+      ],
+      "shots": []
+     },
+     {
+      "name": "Premier lancement (nom + récompense)",
+      "ok": true,
+      "warn": null,
+      "ms": 69504,
+      "notes": [
+       "Cinématique d’ouverture lancée puis passée."
+      ],
+      "shots": [
+       "ordinateur-intro.jpg",
+       "ordinateur-bienvenue.jpg",
+       "ordinateur-recompense.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Accueil",
+      "ok": true,
+      "warn": null,
+      "ms": 14004,
+      "notes": [
+       "Fluidité : 6.1 FPS (sans carte graphique).",
+       "Bots : 49 couleurs et 18 textes vérifiés."
+      ],
+      "shots": [
+       "ordinateur-battle.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Héros",
+      "ok": true,
+      "warn": null,
+      "ms": 20058,
+      "notes": [
+       "Bots : 192 couleurs et 34 textes vérifiés."
+      ],
+      "shots": [
+       "ordinateur-heroes.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Boutique",
+      "ok": true,
+      "warn": null,
+      "ms": 38567,
+      "notes": [
+       "Bots : 41 couleurs et 22 textes vérifiés."
+      ],
+      "shots": [
+       "ordinateur-shop.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Royaume",
+      "ok": true,
+      "warn": null,
+      "ms": 34834,
+      "notes": [
+       "Histoire de Vael affichée et lue jusqu'au bout.",
+       "Fluidité : 12.7 FPS (sans carte graphique).",
+       "Bots : 49 couleurs et 9 textes vérifiés."
+      ],
+      "shots": [
+       "ordinateur-kingdom.jpg",
+       "ordinateur-kingdom-histoire.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Clan",
+      "ok": true,
+      "warn": null,
+      "ms": 9048,
+      "notes": [
+       "Bots : 21 couleurs et 13 textes vérifiés."
+      ],
+      "shots": [
+       "ordinateur-clan.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Retour accueil",
+      "ok": true,
+      "warn": null,
+      "ms": 5899,
+      "notes": [
+       "Fluidité : 5.7 FPS (sans carte graphique)."
+      ],
+      "shots": []
+     },
+     {
+      "name": "Combat complet (une IA joue pour toi)",
+      "ok": true,
+      "warn": null,
+      "ms": 268695,
+      "notes": [
+       "Fluidité en combat : 2.2 FPS (sans carte graphique).",
+       "Combat terminé (win) après 146 s.",
+       "Calcul par image : moyenne 46.9 ms, pire 3346.7 ms."
+      ],
+      "shots": [
+       "ordinateur-combat.jpg",
+       "ordinateur-resultat.jpg"
+      ]
+     },
+     {
+      "name": "Mode Héros (20 s)",
+      "ok": true,
+      "warn": null,
+      "ms": 69904,
+      "notes": [
+       "Fluidité : 2.5 FPS (sans carte graphique)."
+      ],
+      "shots": [
+       "ordinateur-heros.jpg"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "fold",
+    "label": "Galaxy Fold plié (280×653)",
+    "metrics": {
+     "loadMs": 7705,
+     "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh",
+     "fps_battle": 17.4,
+     "fps_kingdom": 35.2,
+     "heapMo": 40,
+     "downloadMo": 9.1,
+     "artHorsCharte": 0,
+     "ux_horsEcran": 0,
+     "ux_coupe": 0,
+     "ux_contraste": 0,
+     "ux_recouverts": 0
+    },
+    "steps": [
+     {
+      "name": "Chargement du jeu",
+      "ok": true,
+      "warn": null,
+      "ms": 7714,
+      "notes": [
+       "Jeu ouvert en 7.7 s (dont 3,6 s minimum d'écran de chargement voulu)."
+      ],
+      "shots": []
+     },
+     {
+      "name": "Premier lancement (nom + récompense)",
+      "ok": true,
+      "warn": null,
+      "ms": 34670,
+      "notes": [
+       "Cinématique d’ouverture lancée puis passée."
+      ],
+      "shots": [
+       "fold-intro.jpg",
+       "fold-bienvenue.jpg",
+       "fold-recompense.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Accueil",
+      "ok": true,
+      "warn": null,
+      "ms": 9627,
+      "notes": [
+       "Fluidité : 15 FPS (sans carte graphique).",
+       "Bots : 48 couleurs et 18 textes vérifiés."
+      ],
+      "shots": [
+       "fold-battle.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Héros",
+      "ok": true,
+      "warn": null,
+      "ms": 5839,
+      "notes": [
+       "Bots : 192 couleurs et 29 textes vérifiés."
+      ],
+      "shots": [
+       "fold-heroes.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Boutique",
+      "ok": true,
+      "warn": null,
+      "ms": 1899,
+      "notes": [
+       "Bots : 41 couleurs et 18 textes vérifiés."
+      ],
+      "shots": [
+       "fold-shop.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Royaume",
+      "ok": true,
+      "warn": null,
+      "ms": 10837,
+      "notes": [
+       "Histoire de Vael affichée et lue jusqu'au bout.",
+       "Fluidité : 35.2 FPS (sans carte graphique).",
+       "Bots : 49 couleurs et 15 textes vérifiés."
+      ],
+      "shots": [
+       "fold-kingdom.jpg",
+       "fold-kingdom-histoire.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Clan",
+      "ok": true,
+      "warn": null,
+      "ms": 1892,
+      "notes": [
+       "Bots : 21 couleurs et 13 textes vérifiés."
+      ],
+      "shots": [
+       "fold-clan.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Retour accueil",
+      "ok": true,
+      "warn": null,
+      "ms": 5676,
+      "notes": [
+       "Fluidité : 17.4 FPS (sans carte graphique)."
+      ],
+      "shots": []
+     }
+    ]
+   },
+   {
+    "id": "mini",
+    "label": "Très petit écran (320×480)",
+    "metrics": {
+     "loadMs": 7374,
+     "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh",
+     "fps_battle": 20.7,
+     "fps_kingdom": 34.3,
+     "heapMo": 48,
+     "downloadMo": 9.1,
+     "artHorsCharte": 0,
+     "ux_horsEcran": 0,
+     "ux_coupe": 0,
+     "ux_contraste": 0,
+     "ux_recouverts": 0
+    },
+    "steps": [
+     {
+      "name": "Chargement du jeu",
+      "ok": true,
+      "warn": null,
+      "ms": 7386,
+      "notes": [
+       "Jeu ouvert en 7.4 s (dont 3,6 s minimum d'écran de chargement voulu)."
+      ],
+      "shots": []
+     },
+     {
+      "name": "Premier lancement (nom + récompense)",
+      "ok": true,
+      "warn": null,
+      "ms": 31246,
+      "notes": [
+       "Cinématique d’ouverture lancée puis passée."
+      ],
+      "shots": [
+       "mini-intro.jpg",
+       "mini-bienvenue.jpg",
+       "mini-recompense.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Accueil",
+      "ok": true,
+      "warn": null,
+      "ms": 9715,
+      "notes": [
+       "Fluidité : 14.4 FPS (sans carte graphique).",
+       "Bots : 49 couleurs et 12 textes vérifiés."
+      ],
+      "shots": [
+       "mini-battle.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Héros",
+      "ok": true,
+      "warn": null,
+      "ms": 6360,
+      "notes": [
+       "Bots : 192 couleurs et 25 textes vérifiés."
+      ],
+      "shots": [
+       "mini-heroes.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Boutique",
+      "ok": true,
+      "warn": null,
+      "ms": 2107,
+      "notes": [
+       "Bots : 41 couleurs et 12 textes vérifiés."
+      ],
+      "shots": [
+       "mini-shop.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Royaume",
+      "ok": true,
+      "warn": null,
+      "ms": 11109,
+      "notes": [
+       "Histoire de Vael affichée et lue jusqu'au bout.",
+       "Fluidité : 34.3 FPS (sans carte graphique).",
+       "Bots : 49 couleurs et 8 textes vérifiés."
+      ],
+      "shots": [
+       "mini-kingdom.jpg",
+       "mini-kingdom-histoire.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Clan",
+      "ok": true,
+      "warn": null,
+      "ms": 1641,
+      "notes": [
+       "Bots : 21 couleurs et 10 textes vérifiés."
+      ],
+      "shots": [
+       "mini-clan.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Retour accueil",
+      "ok": true,
+      "warn": null,
+      "ms": 5672,
+      "notes": [
+       "Fluidité : 20.7 FPS (sans carte graphique)."
+      ],
+      "shots": []
+     }
+    ]
+   },
+   {
+    "id": "paysage",
+    "label": "Téléphone couché (915×412)",
+    "metrics": {
+     "loadMs": 8506,
+     "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftSh",
+     "fps_battle": 14.9,
+     "fps_kingdom": 17.3,
+     "heapMo": 33,
+     "downloadMo": 9.1,
+     "artHorsCharte": 0,
+     "ux_horsEcran": 0,
+     "ux_coupe": 0,
+     "ux_contraste": 0,
+     "ux_recouverts": 0
+    },
+    "steps": [
+     {
+      "name": "Chargement du jeu",
+      "ok": true,
+      "warn": null,
+      "ms": 8516,
+      "notes": [
+       "Jeu ouvert en 8.5 s (dont 3,6 s minimum d'écran de chargement voulu)."
+      ],
+      "shots": []
+     },
+     {
+      "name": "Premier lancement (nom + récompense)",
+      "ok": true,
+      "warn": null,
+      "ms": 38892,
+      "notes": [
+       "Cinématique d’ouverture lancée puis passée."
+      ],
+      "shots": [
+       "paysage-intro.jpg",
+       "paysage-bienvenue.jpg",
+       "paysage-recompense.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Accueil",
+      "ok": true,
+      "warn": null,
+      "ms": 11072,
+      "notes": [
+       "Fluidité : 11.1 FPS (sans carte graphique).",
+       "Bots : 50 couleurs et 11 textes vérifiés."
+      ],
+      "shots": [
+       "paysage-battle.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Héros",
+      "ok": true,
+      "warn": null,
+      "ms": 9159,
+      "notes": [
+       "Bots : 192 couleurs et 14 textes vérifiés."
+      ],
+      "shots": [
+       "paysage-heroes.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Boutique",
+      "ok": true,
+      "warn": null,
+      "ms": 8217,
+      "notes": [
+       "Bots : 41 couleurs et 12 textes vérifiés."
+      ],
+      "shots": [
+       "paysage-shop.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Royaume",
+      "ok": true,
+      "warn": null,
+      "ms": 16879,
+      "notes": [
+       "Histoire de Vael affichée et lue jusqu'au bout.",
+       "Fluidité : 17.3 FPS (sans carte graphique).",
+       "Bots : 49 couleurs et 7 textes vérifiés."
+      ],
+      "shots": [
+       "paysage-kingdom.jpg",
+       "paysage-kingdom-histoire.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Clan",
+      "ok": true,
+      "warn": null,
+      "ms": 4909,
+      "notes": [
+       "Bots : 21 couleurs et 7 textes vérifiés."
+      ],
+      "shots": [
+       "paysage-clan.jpg"
+      ]
+     },
+     {
+      "name": "Onglet Retour accueil",
+      "ok": true,
+      "warn": null,
+      "ms": 5714,
+      "notes": [
+       "Fluidité : 14.9 FPS (sans carte graphique)."
+      ],
+      "shots": []
+     }
+    ]
+   },
+   {
+    "id": "guardian",
+    "label": "Appli Guardian (téléphone)",
+    "metrics": {},
+    "steps": [
+     {
+      "name": "Ouverture du tableau de bord",
+      "ok": false,
+      "warn": null,
+      "ms": 168,
+      "notes": [
+       "Échec : page introuvable (HTTP 404) · écran affiché : aucun écran · capture enregistrée."
+      ],
+      "shots": [
+       "guardian-erreur-1.jpg"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "bots",
+    "label": "Bots sans écran",
+    "metrics": {
+     "cheatTests": 15,
+     "cheatRefused": 13,
+     "balance": {
+      "matches": 600,
+      "seconds": 14,
+      "best": [
+       "Korvaal",
+       58.9
+      ],
+      "worst": [
+       "Os-Errants",
+       34.2
+      ]
+     }
+    },
+    "steps": [
+     {
+      "name": "Anti-triche : règles du jeu",
+      "ok": true,
+      "warn": null,
+      "ms": 10,
+      "notes": [
+       "13/15 tentatives de triche repoussées.",
+       "ℹ️ Limite connue sans serveur — PV du Sanctuaire ennemi mis à 1 : accepté (aucun serveur ne garde la vraie valeur).",
+       "ℹ️ Limite connue sans serveur — Jouer à la place de l’adversaire : accepté (les règles ne savent pas qui envoie la commande : rôle du futur serveur)."
+      ],
+      "shots": []
+     },
+     {
+      "name": "Équilibreur : 600 combats IA contre IA",
+      "ok": true,
+      "warn": null,
+      "ms": 14482,
+      "notes": [
+       "600 combats en 14 s. Meilleur : Korvaal 58.9 % · plus faible : Os-Errants 34.2 % (seuils d'alerte : 25-75 %)."
+      ],
+      "shots": []
+     }
+    ]
+   }
+  ],
+  "static": [
+   {
+    "name": "version.json est valide",
+    "ok": true,
+    "detail": "",
+    "level": "bloquant"
+   },
+   {
+    "name": "Même version dans index.html et version.json",
+    "ok": true,
+    "detail": "",
+    "level": "bloquant"
+   },
+   {
+    "name": "Format de version AAAA-MM-JJ.n",
+    "ok": true,
+    "detail": "",
+    "level": "bloquant"
+   },
+   {
+    "name": "Tous les fichiers JS sont dans le mode hors ligne (sw.js)",
+    "ok": true,
+    "detail": "",
+    "level": "bloquant"
+   },
+   {
+    "name": "Tous les fichiers listés dans sw.js existent",
+    "ok": true,
+    "detail": "",
+    "level": "bloquant"
+   },
+   {
+    "name": "Aucune faute de syntaxe dans le code",
+    "ok": true,
+    "detail": "",
+    "level": "bloquant"
+   },
+   {
+    "name": "Aucune faute de syntaxe dans les scripts du Guardian",
+    "ok": true,
+    "detail": "",
+    "level": "bloquant"
+   },
+   {
+    "name": "Bibliothèque 3D (three.js) présente",
+    "ok": true,
+    "detail": "",
+    "level": "bloquant"
+   },
+   {
+    "name": "Manifeste d'installation valide et icônes présentes",
+    "ok": true,
+    "detail": "",
+    "level": "bloquant"
+   }
+  ]
+ },
+ "liveVersion": "2026-11-24.1",
+ "shotsAt": "2026-12-19T08:18:42.250Z",
+ "lastPublication": {
+  "at": "2026-11-24T03:00:38.944Z",
+  "version": "2026-11-24.1",
+  "sha": "2ef4664",
+  "prev": null,
+  "url": "https://github.com/nicolas06061997/mythoria-game/actions/runs/45313371542"
+ },
+ "lastReport": "2026-12-18"
+}

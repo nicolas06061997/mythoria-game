@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-12",
+ "at": "2026-12-12T09:55:50.506Z",
+ "checks": 1,
+ "liveChecks": 1,
+ "liveOk": 1,
+ "trialChecks": 0,
+ "detected": [],
+ "resolved": [],
+ "publications": 0,
+ "rollbacks": 0,
+ "blocked": 0,
+ "open": [
+  {
+   "title": "Erreur JavaScript (Appli Guardian)",
+   "where": "Appli Guardian (téléphone)",
+   "level": "à surveiller",
+   "since": "2026-11-26T09:48:25.481Z"
+  },
+  {
+   "title": "Ouverture du tableau de bord",
+   "where": "Appli Guardian (téléphone)",
+   "level": "à surveiller",
+   "since": "2026-11-26T09:48:25.481Z"
+  }
+ ],
+ "loadPhoneS": 10.1,
+ "version": "2026-11-24.1",
+ "next": [
+  "Corriger les problèmes encore ouverts (2).",
+  "Mise en service des agents Claude (Réparateur, Graphiste, Équilibreur) : étape 4 du plan."
+ ]
+}
